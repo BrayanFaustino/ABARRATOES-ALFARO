@@ -1,0 +1,14 @@
+{% extends 'extras/navegacion.html' %}
+
+{% block pag %}
+<title> Productos </title>
+
+<h1>Productos</h1>
+
+{% for productos in productos %}
+
+<h3>{%  if productos.sold == True %} 🔴 {% else %} 🟢 {% endif %}  {{ productos.title }} --- {{ productos.price }}</h3>
+
+{% endfor %}
+
+{% endblock %}
